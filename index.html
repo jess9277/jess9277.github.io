@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Almacén para Niñas - Dulce Moda</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8fc;
+    color: #333;
+  }
+
+  header {
+    background-color: #ffb6c1;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 1.8em;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  nav {
+    background-color: #ffe4ec;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 10px 0;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #d63384;
+    font-weight: 600;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  section {
+    padding: 30px;
+    text-align: center;
+  }
+
+  h2 {
+    color: #d63384;
+    margin-bottom: 20px;
+  }
+
+  .productos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .producto {
+    background: white;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+  }
+
+  .producto:hover {
+    transform: scale(1.05);
+  }
+
+  .producto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .producto h3 {
+    color: #ff69b4;
+    font-size: 1.2em;
+    margin: 10px 0;
+  }
+
+  .producto p {
+    margin: 0 0 10px;
+    color: #555;
+  }
+
+  button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background-color: #e75480;
+  }
+
+  footer {
+    text-align: center;
+    background-color: #ffb6c1;
+    padding: 15px;
+    color: white;
+    margin-top: 30px;
+  }
+</style>
+</head>
+<body>
+
+<header>✨ Dulce Moda - Ropa para Niñas ✨</header>
+
+<nav>
+  <a href="#vestidos">Vestidos</a>
+  <a href="#faldas">Faldas</a>
+  <a href="#blusas">Blusas</a>
+</nav>
+
+<section id="vestidos">
+  <h2>👗 Vestidos</h2>
+  <div class="productos">
+    <div class="producto">
+      <img src="https://i.imgur.com/yt4QyJx.jpg" alt="Vestido rosa">
+      <h3>Vestido Rosa Encantado</h3>
+      <p>$85.000</p>
+      <button onclick="agregarCarrito('Vestido Rosa Encantado')">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://i.imgur.com/Ezqgmz1.jpg" alt="Vestido flores">
+      <h3>Vestido de Flores</h3>
+      <p>$92.000</p>
+      <button onclick="agregarCarrito('Vestido de Flores')">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://i.imgur.com/NhRjyPY.jpg" alt="Vestido azul">
+      <h3>Vestido Azul Cielo</h3>
+      <p>$89.000</p>
+      <button onclick="agregarCarrito('Vestido Azul Cielo')">Agregar al carrito</button>
+    </div>
+  </div>
+</section>
+
+<section id="faldas">
+  <h2>🩰 Faldas</h2>
+  <div class="productos">
+    <div class="producto">
+      <img src="https://i.imgur.com/h6CRQXD.jpg" alt="Falda tul">
+      <h3>Falda de Tul Rosa</h3>
+      <p>$55.000</p>
+      <button onclick="agregarCarrito('Falda de Tul Rosa')">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://i.imgur.com/DG2UeVf.jpg" alt="Falda denim">
+      <h3>Falda Denim</h3>
+      <p>$60.000</p>
+      <button onclick="agregarCarrito('Falda Denim')">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://i.imgur.com/5uCuEkZ.jpg" alt="Falda blanca">
+      <h3>Falda Blanca Encaje</h3>
+      <p>$58.000</p>
+      <button onclick="agregarCarrito('Falda Blanca Encaje')">Agregar al carrito</button>
+    </div>
+  </div>
+</section>
+
+<section id="blusas">
+  <h2>👚 Blusas</h2>
+  <div class="productos">
+    <div class="producto">
+      <img src="https://i.imgur.com/yAg6hy6.jpg" alt="Blusa corazón">
+      <h3>Blusa Corazón</h3>
+      <p>$45.000</p>
+      <button onclick="agregarCarrito('Blusa Corazón')">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://i.imgur.com/7qOYzF3.jpg" alt="Blusa flores">
+      <h3>Blusa con Flores</h3>
+      <p>$49.000</p>
+      <button onclick="agregarCarrito('Blusa con Flores')">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://i.imgur.com/vHDTAXz.jpg" alt="Blusa blanca">
+      <h3>Blusa Blanca Lazo</h3>
+      <p>$47.000</p>
+      <button onclick="agregarCarrito('Blusa Blanca Lazo')">Agregar al carrito</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  💕 Dulce Moda © 2025 - Todos los derechos reservados 💕
+</footer>
+
+<script>
+  const carrito = [];
+
+  function agregarCarrito(producto) {
+    carrito.push(producto);
+    alert(${producto} fue agregado al carrito 🛍);
+    console.log("Carrito actual:", carrito);
+  }
+</script>
+
+</body>
+</html>
